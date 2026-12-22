@@ -1,0 +1,2 @@
+﻿# Local trust boundary
+Use synthetic data only. Never expose either server to a shared network. Default access is open to local users. DG_PASSWORD enables one shared secret checked against the environment. Sessions are process-local cookies. There are no distinct reviewer identities or roles. Data and revision history remain unencrypted on disk. Image conversion does not remove burned-in text. Use only trusted documents. The assistant quotes excerpts as data and has no tool execution capability. Restrict filesystem access. No HIPAA or regulatory claims.

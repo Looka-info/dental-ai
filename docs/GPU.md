@@ -1,0 +1,6 @@
+﻿# GPU training
+Run train_gpu.bat from the project root with the original data/dental.zip present. See [dataset restrictions](CONDITIONS.md). The launcher uses the app environment and a separate data/cuda PyTorch installation. This run used Windows, Python 3.13, torch 2.10.0+cu130 and the NVIDIA GTX 1660 SUPER. The bat file exits if CUDA is unavailable. The default app environment remains CPU-only.
+
+The 12-label classifier trains from scratch. The loader compares the four image partitions against the original manifest. All input batches, network parameters, gradients and loss calculations use CUDA. Image decoding, loading and metric aggregation use CPU. Timing includes training and validation across epochs, excluding installation, image preparation and final testing.
+
+Outputs go to models/gpu and replace earlier GPU runs there. conditions.pt contains the selected state dictionary in portable form. conditions.json records the device, measured PyTorch allocator peaks, checkpoint SHA-256, validation history, thresholds and test results. The GPU run is separate from the original app model. No segmentation weights or live review settings are replaced. Results are exploratory. Patient-level separation was not verified.

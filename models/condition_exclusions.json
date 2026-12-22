@@ -1,0 +1,18 @@
+{
+  "train": {
+    "bad_labels": 2,
+    "duplicates": 115
+  },
+  "validation": {
+    "bad_labels": 0,
+    "duplicates": 37
+  },
+  "test": {
+    "bad_labels": 0,
+    "duplicates": 2
+  },
+  "external": {
+    "bad_labels": 1,
+    "duplicates": 2
+  }
+}
