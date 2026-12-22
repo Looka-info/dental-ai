@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img">
+<rect width="920" height="520" fill="#ffffff"/>
+<text x="90" y="48" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#101828">Condition classifier AP by label</text>
+<text x="90" y="76" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#667085">Whole-image multilabel AP, internal test vs external. Source: docs/RESULTS.md</text>
+<line x1="90" y1="430.0" x2="880" y2="430.0" stroke="#eaecf0"/>
+<text x="78" y="435.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">0.0</text>
+<line x1="90" y1="366.0" x2="880" y2="366.0" stroke="#eaecf0"/>
+<text x="78" y="371.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">0.2</text>
+<line x1="90" y1="302.0" x2="880" y2="302.0" stroke="#eaecf0"/>
+<text x="78" y="307.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">0.4</text>
+<line x1="90" y1="238.0" x2="880" y2="238.0" stroke="#eaecf0"/>
+<text x="78" y="243.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">0.6</text>
+<line x1="90" y1="174.0" x2="880" y2="174.0" stroke="#eaecf0"/>
+<text x="78" y="179.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">0.8</text>
+<line x1="90" y1="110.0" x2="880" y2="110.0" stroke="#eaecf0"/>
+<text x="78" y="115.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">1.0</text>
+<rect x="99.2" y="204.7" width="17.7" height="225.3" rx="5" fill="#0e9384"/>
+<text x="108.1" y="196.7" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.704</text>
+<rect x="122.9" y="183.3" width="17.7" height="246.7" rx="5" fill="#98a2b3"/>
+<text x="131.8" y="175.3" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.771</text>
+<text x="122.9" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Implant</text>
+<rect x="165.0" y="143.0" width="17.7" height="287.0" rx="5" fill="#0e9384"/>
+<text x="173.9" y="135.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.897</text>
+<rect x="188.7" y="166.6" width="17.7" height="263.4" rx="5" fill="#98a2b3"/>
+<text x="197.6" y="158.6" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.823</text>
+<text x="188.7" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Prosthetic</text>
+<rect x="230.9" y="137.5" width="17.7" height="292.5" rx="5" fill="#0e9384"/>
+<text x="239.7" y="129.5" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.914</text>
+<rect x="254.6" y="137.5" width="17.7" height="292.5" rx="5" fill="#98a2b3"/>
+<text x="263.4" y="129.5" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.914</text>
+<text x="254.6" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Filling</text>
+<rect x="296.7" y="130.2" width="17.7" height="299.8" rx="5" fill="#0e9384"/>
+<text x="305.6" y="122.2" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.937</text>
+<rect x="320.4" y="137.5" width="17.7" height="292.5" rx="5" fill="#98a2b3"/>
+<text x="329.3" y="129.5" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.914</text>
+<text x="320.4" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Endodontic</text>
+<rect x="362.6" y="235.8" width="17.7" height="194.2" rx="5" fill="#0e9384"/>
+<text x="371.4" y="227.8" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.607</text>
+<rect x="386.2" y="228.1" width="17.7" height="201.9" rx="5" fill="#98a2b3"/>
+<text x="395.1" y="220.1" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.631</text>
+<text x="386.2" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Caries</text>
+<rect x="428.4" y="279.0" width="17.7" height="151.0" rx="5" fill="#0e9384"/>
+<text x="437.2" y="271.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.472</text>
+<rect x="452.1" y="222.0" width="17.7" height="208.0" rx="5" fill="#98a2b3"/>
+<text x="460.9" y="214.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.650</text>
+<text x="452.1" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Bone resorption</text>
+<rect x="494.2" y="136.9" width="17.7" height="293.1" rx="5" fill="#0e9384"/>
+<text x="503.1" y="128.9" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.916</text>
+<rect x="517.9" y="197.7" width="17.7" height="232.3" rx="5" fill="#98a2b3"/>
+<text x="526.8" y="189.7" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.726</text>
+<text x="517.9" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Impacted</text>
+<rect x="560.0" y="248.2" width="17.7" height="181.8" rx="5" fill="#0e9384"/>
+<text x="568.9" y="240.2" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.568</text>
+<rect x="583.7" y="300.7" width="17.7" height="129.3" rx="5" fill="#98a2b3"/>
+<text x="592.6" y="292.7" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.404</text>
+<text x="583.7" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Apical perio.</text>
+<rect x="625.9" y="255.9" width="17.7" height="174.1" rx="5" fill="#0e9384"/>
+<text x="634.7" y="247.9" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.544</text>
+<rect x="649.6" y="284.1" width="17.7" height="145.9" rx="5" fill="#98a2b3"/>
+<text x="658.4" y="276.1" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.456</text>
+<text x="649.6" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Root fragment</text>
+<rect x="691.7" y="333.7" width="17.7" height="96.3" rx="5" fill="#0e9384"/>
+<text x="700.6" y="325.7" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.301</text>
+<rect x="715.4" y="334.0" width="17.7" height="96.0" rx="5" fill="#98a2b3"/>
+<text x="724.3" y="326.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.300</text>
+<text x="715.4" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Furcation</text>
+<rect x="757.5" y="158.6" width="17.7" height="271.4" rx="5" fill="#0e9384"/>
+<text x="766.4" y="150.6" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.848</text>
+<rect x="781.2" y="110.0" width="17.7" height="320.0" rx="5" fill="#98a2b3"/>
+<text x="790.1" y="102.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">1.000</text>
+<text x="781.2" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Orthodontic</text>
+<rect x="823.4" y="120.9" width="17.7" height="309.1" rx="5" fill="#0e9384"/>
+<text x="832.2" y="112.9" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.966</text>
+<rect x="847.1" y="390.0" width="17.7" height="40.0" rx="5" fill="#98a2b3"/>
+<text x="855.9" y="382.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.125</text>
+<text x="847.1" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Surgical</text>
+<rect x="90" y="492" width="14" height="14" rx="3" fill="#0e9384"/>
+<text x="110" y="504" font-family="Arial" font-size="13" fill="#667085">Internal, 98 images</text>
+<rect x="290" y="492" width="14" height="14" rx="3" fill="#98a2b3"/>
+<text x="310" y="504" font-family="Arial" font-size="13" fill="#667085">External, 177 images</text>
+<text x="880" y="504" text-anchor="end" font-family="Arial" font-size="12" fill="#667085">Research prototype. No clinical validation.</text>
+</svg>

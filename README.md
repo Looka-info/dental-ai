@@ -4,7 +4,11 @@
 
 [Muhammad Umer](https://mumer.info) · AI/ML Engineer and Full-Stack Developer
 
+[![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Next.js](https://img.shields.io/badge/Next.js-frontend-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![Hugging Face model](https://img.shields.io/badge/Hugging%20Face-dentalguard--panoramic--detector-yellow)](https://huggingface.co/Looka-info/dentalguard-panoramic-detector)
+[![Research prototype](https://img.shields.io/badge/status-research%20prototype-orange)](#research-use-only)
 
 > Local research prototype. Use synthetic or de-identified inputs only.
 > No diagnostic, coverage or treatment decisions. No clinical validation.
@@ -65,6 +69,23 @@ These are research metrics on the splits described in the docs. They are not
 clinical performance estimates, and the three models were evaluated
 differently, so their numbers are not directly comparable.
 
+
+## Results at a glance
+
+Research metrics only, on the splits described in the docs. No clinical
+validation. The three models were evaluated differently, so their numbers
+are not directly comparable.
+
+![Bar chart of STS U-Net test Dice 0.864, IoU 0.771, precision 0.858 and recall 0.875 on 59 test images](docs/assets/segmentation-metrics.svg)
+
+![Grouped bar chart comparing internal and external results: condition classifier macro AP 0.723 internal and 0.643 external, region detector mAP50 0.356 internal and 0.227 external](docs/assets/internal-vs-external.svg)
+
+![Grouped bar chart of condition classifier average precision for 12 labels, internal test on 98 images versus external on 177 images](docs/assets/condition-ap-by-label.svg)
+
+Full tables: [held-out results](docs/RESULTS.md),
+[STS U-Net model card](docs/MODEL_CARD.md),
+[region detector](docs/DETECTOR.md).
+
 ## What the app does
 
 - **X-ray studio** at `/`: test a de-identified adult panorama in memory.
@@ -91,6 +112,25 @@ snapshots and revision events. Images are grayscale PNG files keyed by random
 IDs. A rerun archives the previous snapshot and reopens review. The evidence
 tree projects stored references on demand. Full detail:
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/API.md](docs/API.md).
+
+
+```mermaid
+flowchart LR
+    A[De-identified panoramic X-ray] --> B[STS U-Net tooth segmentation]
+    A --> C[Condition classifier]
+    A --> D[Region detector on Hugging Face]
+    B --> E[Tooth numbering and mask consistency]
+    C --> F[Review prompts, withheld labels suppressed]
+    D --> G[Numbered finding boxes]
+    E --> H[Human review workspace]
+    F --> H
+    G --> H
+    I[Case notes] --> J[Reference checking, Universal numbering]
+    K[Policy text] --> L[BM25 and trigram retrieval]
+    J --> H
+    L --> H
+    H --> M[PDF, CSV, JSON and HTML report]
+```
 
 ## Local setup
 

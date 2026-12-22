@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img">
+<rect width="920" height="520" fill="#ffffff"/>
+<text x="90" y="48" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#101828">Internal vs external test results</text>
+<text x="90" y="76" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#667085">Condition classifier macro AP and region detector mAP50. Sources: docs/RESULTS.md, docs/DETECTOR.md</text>
+<line x1="90" y1="430.0" x2="880" y2="430.0" stroke="#eaecf0"/>
+<text x="78" y="435.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">0.0</text>
+<line x1="90" y1="366.0" x2="880" y2="366.0" stroke="#eaecf0"/>
+<text x="78" y="371.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">0.2</text>
+<line x1="90" y1="302.0" x2="880" y2="302.0" stroke="#eaecf0"/>
+<text x="78" y="307.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">0.4</text>
+<line x1="90" y1="238.0" x2="880" y2="238.0" stroke="#eaecf0"/>
+<text x="78" y="243.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">0.6</text>
+<line x1="90" y1="174.0" x2="880" y2="174.0" stroke="#eaecf0"/>
+<text x="78" y="179.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">0.8</text>
+<line x1="90" y1="110.0" x2="880" y2="110.0" stroke="#eaecf0"/>
+<text x="78" y="115.0" text-anchor="end" font-family="Arial" font-size="13" fill="#667085">1.0</text>
+<rect x="233.5" y="198.6" width="48.0" height="231.4" rx="5" fill="#0e9384"/>
+<text x="257.5" y="190.6" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.723</text>
+<rect x="287.5" y="224.2" width="48.0" height="205.8" rx="5" fill="#98a2b3"/>
+<text x="311.5" y="216.2" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.643</text>
+<text x="287.5" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Condition</text>
+<text x="287.5" y="473" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">classifier macro</text>
+<text x="287.5" y="490" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">AP</text>
+<rect x="628.5" y="316.1" width="48.0" height="113.9" rx="5" fill="#0e9384"/>
+<text x="652.5" y="308.1" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.356</text>
+<rect x="682.5" y="357.4" width="48.0" height="72.6" rx="5" fill="#98a2b3"/>
+<text x="706.5" y="349.4" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#101828">0.227</text>
+<text x="682.5" y="456" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">Region detector</text>
+<text x="682.5" y="473" text-anchor="middle" font-family="Arial" font-size="13" fill="#101828">mAP50</text>
+<rect x="90" y="492" width="14" height="14" rx="3" fill="#0e9384"/>
+<text x="110" y="504" font-family="Arial" font-size="13" fill="#667085">Internal test, 98 films</text>
+<rect x="322" y="492" width="14" height="14" rx="3" fill="#98a2b3"/>
+<text x="342" y="504" font-family="Arial" font-size="13" fill="#667085">External test, 177 films</text>
+<text x="880" y="504" text-anchor="end" font-family="Arial" font-size="12" fill="#667085">Research prototype. No clinical validation.</text>
+</svg>

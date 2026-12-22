@@ -35,3 +35,10 @@ models/*split*.json
 models/oriented/progress.json
 models/**/*split*.json
 frontend/AGENTS.md
+
+# Secrets and local credentials
+*.key
+*.pem
+.env.local
+# Chart assets in docs are source, not generated screens
+!docs/assets/*.svg
